@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartika Putri Azzahra — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Cormorant+Garamond:ital,wght@0,300;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <button class="send-btn" id="sendMsgBtn">Send Message</button>
+    <button class="menu-btn" id="openMenuBtn">Menu</button>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       MENU OVERLAY
+  ═══════════════════════════════════════ -->
+  <div class="menu-overlay" id="menuOverlay">
+    <button class="close-btn" id="closeMenuBtn">Close</button>
+    <nav class="overlay-nav">
+      <a href="#home"       class="overlay-link" data-index="1">Home</a>
+      <a href="#about"      class="overlay-link" data-index="2">About Me</a>
+      <a href="#project"    class="overlay-link" data-index="3">Project</a>
+      <a href="#experience" class="overlay-link" data-index="4">Experience</a>
+      <a href="#skill"      class="overlay-link" data-index="5">Skill</a>
+      <a href="#contact"    class="overlay-link" data-index="6">Contact</a>
+    </nav>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SECTION 00 — HOME
+  ═══════════════════════════════════════ -->
+  <section id="home" class="section-home">
+    <div class="home-deco-circle"></div>
+    <div class="home-deco-circle two"></div>
+
+    <div class="about-text-col reveal delay-2">
+        
+        <h2 class="about-greeting">
+          Welcome to<br>My<br>CV!.
+        </h2>
+        <p class="about-desc">
+          Aspiring Software Developer with strong interest in web development, UI design, and creating innovative digital solutions.
+        </p>
+    
+
+    <div class="email-row hero-anim-4">
+      <a class="learn-more" href="#experience">Learn More</a>
+    </div>
+ 
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECTION 01 — ABOUT ME
+  ═══════════════════════════════════════ -->
+  <section id="about" class="section-about">
+    <div class="about-inner">
+
+      <div class="about-img-col reveal">
+        <div class="about-photo-frame">
+          <div class="about-photo-inner"></div>
+        </div>
+      </div>
+
+      <div class="about-text-col reveal delay-2">
+        <div class="section-eyebrow" style="text-align: end;">
+          <span class="eyebrow-num"># 01</span>
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-tag">About Me</span>
+        </div>
+        <h2 class="about-greeting">
+          Hi! I am<br>Kartika Putri Azzahra.
+        </h2>
+        <p class="about-desc">
+          I'm Kartika Putri Azzahra, a web developer focused on UI/UX
+          and front-end, creating modern and responsive websites.
+        </p>
+
+        <div class="about-cta-row">
+          <input class="email-input" type="email" placeholder="Your Email Address" />
+          <button class="hire-btn">Hire Me</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECTION 02 — PROJECT
+  ═══════════════════════════════════════ -->
+   <section id="project" class="section-project">
+ 
+    <div class="project-header reveal">
+      <div class="project-header-left">
+        <div class="section-eyebrow inline">
+          <span class="eyebrow-num"># 02</span>
+          <span class="eyebrow-tag">Project</span>
+        </div>
+        <h2 class="project-title">PROJECT</h2>
+      </div>
+      <p class="project-count">
+        Six projects including a company profile, landing page,
+        portfolio, e-commerce, blog, and interactive website with
+        a modern, responsive design.
+      </p>
+    </div>
+ 
+    <!-- CAROUSEL -->
+    <div class="carousel-wrapper">
+      <div class="carousel-track" id="carouselTrack">
+ 
+        <!-- CARD 1 — KolebCuy (Company Profile) -->
+        <div class="project-card" data-url="https://fabiannshikii-hub.github.io/KolebCuy1/">
+          <div class="card-preview">
+            <iframe src="https://fabiannshikii-hub.github.io/KolebCuy1/" loading="lazy" tabindex="-1" title="KolebCuy Preview"></iframe>
+            <div class="card-preview-overlay">
+              <span class="card-open-icon">↗</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Company Profile</span>
+            <h3 class="card-title">KolebCuy</h3>
+          </div>
+        </div>
+ 
+        <!-- CARD 2 — Sekolah Tercinta (Company Profile) -->
+        <div class="project-card" data-url="https://kartikaptzz.github.io/Proyek-Kartika-/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/Proyek-Kartika-/" loading="lazy" tabindex="-1" title="Sekolah Tercinta Preview"></iframe>
+            <div class="card-preview-overlay">
+              <span class="card-open-icon">↗</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Company Profile</span>
+            <h3 class="card-title">Sekolah Tercinta</h3>
+          </div>
+        </div>
+ 
+        <!-- CARD 3 — Environs (Landing Page) -->
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-3/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-3/" loading="lazy" tabindex="-1" title="Environs Preview"></iframe>
+            <div class="card-preview-overlay">
+              <span class="card-open-icon">↗</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Landing Page</span>
+            <h3 class="card-title">Environs — Pulihkan Bumi</h3>
+          </div>
+        </div>
+ 
+        <!-- CARD 4 — ARANG Coffee House -->
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-4/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-4/" loading="lazy" tabindex="-1" title="ARANG Coffee Preview"></iframe>
+            <div class="card-preview-overlay">
+              <span class="card-open-icon">↗</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Coffee House</span>
+            <h3 class="card-title">ARANG — Coffee House</h3>
+          </div>
+        </div>
+ 
+        <!-- CARD 5 — FoodKar -->
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-5/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-5/" loading="lazy" tabindex="-1" title="FoodKar Preview"></iframe>
+            <div class="card-preview-overlay">
+              <span class="card-open-icon">↗</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">E-Commerce</span>
+            <h3 class="card-title">FoodKar — Uenak Tenan</h3>
+          </div>
+        </div>
+ 
+        <!-- CARD 6 — LUMIÈRE Parfum -->
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-6/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-6/" loading="lazy" tabindex="-1" title="LUMIÈRE Preview"></iframe>
+            <div class="card-preview-overlay">
+              <span class="card-open-icon">↗</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Interactive</span>
+            <h3 class="card-title">LUMIÈRE — Maison de Parfum</h3>
+          </div>
+        </div>
+ 
+        <!-- ── DUPLICATE SET for infinite loop ── -->
+        <div class="project-card" data-url="https://fabiannshikii-hub.github.io/KolebCuy1/">
+          <div class="card-preview">
+            <iframe src="https://fabiannshikii-hub.github.io/KolebCuy1/" loading="lazy" tabindex="-1" title="KolebCuy Preview"></iframe>
+            <div class="card-preview-overlay"><span class="card-open-icon">↗</span></div>
+          </div>
+          <div class="card-body"><span class="card-tag">Company Profile</span><h3 class="card-title">KolebCuy</h3></div>
+        </div>
+ 
+        <div class="project-card" data-url="https://kartikaptzz.github.io/Proyek-Kartika-/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/Proyek-Kartika-/" loading="lazy" tabindex="-1" title="Sekolah Tercinta Preview"></iframe>
+            <div class="card-preview-overlay"><span class="card-open-icon">↗</span></div>
+          </div>
+          <div class="card-body"><span class="card-tag">Company Profile</span><h3 class="card-title">Sekolah Tercinta</h3></div>
+        </div>
+ 
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-3/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-3/" loading="lazy" tabindex="-1" title="Environs Preview"></iframe>
+            <div class="card-preview-overlay"><span class="card-open-icon">↗</span></div>
+          </div>
+          <div class="card-body"><span class="card-tag">Landing Page</span><h3 class="card-title">Environs — Pulihkan Bumi</h3></div>
+        </div>
+ 
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-4/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-4/" loading="lazy" tabindex="-1" title="ARANG Coffee Preview"></iframe>
+            <div class="card-preview-overlay"><span class="card-open-icon">↗</span></div>
+          </div>
+          <div class="card-body"><span class="card-tag">Coffee House</span><h3 class="card-title">ARANG — Coffee House</h3></div>
+        </div>
+ 
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-5/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-5/" loading="lazy" tabindex="-1" title="FoodKar Preview"></iframe>
+            <div class="card-preview-overlay"><span class="card-open-icon">↗</span></div>
+          </div>
+          <div class="card-body"><span class="card-tag">E-Commerce</span><h3 class="card-title">FoodKar — Uenak Tenan</h3></div>
+        </div>
+ 
+        <div class="project-card" data-url="https://kartikaptzz.github.io/PROYEK-6/">
+          <div class="card-preview">
+            <iframe src="https://kartikaptzz.github.io/PROYEK-6/" loading="lazy" tabindex="-1" title="LUMIÈRE Preview"></iframe>
+            <div class="card-preview-overlay"><span class="card-open-icon">↗</span></div>
+          </div>
+          <div class="card-body"><span class="card-tag">Interactive</span><h3 class="card-title">LUMIÈRE — Maison de Parfum</h3></div>
+        </div>
+ 
+      </div>
+    </div>
+ 
+  </section>
+ 
+ 
+  <!-- ═══════════════════════════════════════
+       SECTION 03 — EXPERIENCE
+  ═══════════════════════════════════════ -->
+  <section id="experience" class="section-experience">
+    <div class="exp-inner">
+
+      <div class="section-header reveal">
+        <div class="section-eyebrow">
+          <span class="eyebrow-num"># 03</span>
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-tag">Experience</span>
+        </div>
+        <h2 class="section-big-title">EXPERIENCE</h2>
+      </div>
+      <div>
+      <p class="exp-text reveal delay-2">
+        I have experience building various websites, including landing
+        pages, company profiles, and interactive web designs. I focus on
+        creating modern, responsive, and user-friendly interfaces using
+        HTML, CSS, JavaScript, and Bootstrap.
+      </p>
+    </div>
+      <div class="email-row exp-cta-row">
+      <button class="hire-btn" id="openPdfBtn" type="button">Hire Me</button>
+    </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECTION 04 — SKILLS
+  ═══════════════════════════════════════ -->
+  <section id="skill" class="section-skill">
+    <div class="skills-inner">
+
+      <div class="section-header reveal">
+        <div class="section-eyebrow">
+          <span class="eyebrow-num"># 04</span>
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-tag">Skills</span>
+        </div>
+        <h2 class="section-big-title">MY SKILLS</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-item" data-delay="0">
+          <div class="skill-row">
+            <div class="skill-icon html-icon">
+              <svg viewBox="0 0 32 32" width="20" height="20"><path fill="#e04e35" d="M4 0l2.4 27L16 30l9.6-3L28 0z"/><path fill="#f47a5a" d="M16 2.3v25.4l7.8-2.2 2-22.3z"/><path fill="#fff" d="M16 8h-5.2l.4 4H16v4h-4.4l.3 4H16v4h-3.9l-.5-6H9l.9 10.4L16 26v-4h-.3l-2.2-.6-.2-2.4H16v-4H9.3l-.3-4H16V8z"/></svg>
+            </div>
+            <span class="skill-label">html</span>
+            <span class="skill-pct">60%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill html-fill" data-width="60"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-delay="100">
+          <div class="skill-row">
+            <div class="skill-icon figma-icon">
+              <svg viewBox="0 0 32 32" width="20" height="20"><path fill="#a259ff" d="M16 0C7.16 0 0 7.16 0 16s7.16 16 16 16 16-7.16 16-16S24.84 0 16 0z"/><path fill="#f24e1e" d="M16 16a5.33 5.33 0 1 0 0-10.67A5.33 5.33 0 0 0 16 16z"/><path fill="#ff7262" d="M10.67 16a5.33 5.33 0 1 1-10.67 0h10.67z"/><path fill="#1abcfe" d="M10.67 16a5.33 5.33 0 1 0 10.67 0h-10.67z"/><path fill="#0acf83" d="M10.67 10.67a5.33 5.33 0 1 0 10.67 0 5.33 5.33 0 0 0-10.67 0z"/></svg>
+            </div>
+            <span class="skill-label">figma</span>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill figma-fill" data-width="75"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-delay="200">
+          <div class="skill-row">
+            <div class="skill-icon css-icon">
+              <svg viewBox="0 0 32 32" width="20" height="20"><path fill="#2965f1" d="M4 0l2.4 27L16 30l9.6-3L28 0z"/><path fill="#6d9dff" d="M16 2.3v25.4l7.8-2.2 2-22.3z"/><path fill="#fff" d="M16 8H9l.3 3.5H16v3.5h-6.5l.3 4h6.2V23l-3.9-1-.3-3h-3.5l.5 6.3L16 27v-4h-.3L12 22.5l-.3-2.5H16v-4H9.3l-.3-4H16V8z"/></svg>
+            </div>
+            <span class="skill-label">css</span>
+            <span class="skill-pct">50%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill css-fill" data-width="50"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-delay="300">
+          <div class="skill-row">
+            <div class="skill-icon bootstrap-icon">
+              <svg viewBox="0 0 32 32" width="20" height="20"><rect width="32" height="32" rx="5" fill="#6f42c1"/><path fill="white" d="M8 8h7c3 0 5 1.5 5 4 0 1.5-.8 2.8-2 3.3C20.2 16 21 17.5 21 19c0 2.8-2.2 5-5 5H8V8zm3 3v4h3.5c1.4 0 2.5-.9 2.5-2s-1.1-2-2.5-2H11zm0 7v4h4c1.4 0 2.5-1 2.5-2s-1.1-2-2.5-2h-4z"/></svg>
+            </div>
+            <span class="skill-label">bootstrap</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill bootstrap-fill" data-width="70"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-delay="400">
+          <div class="skill-row">
+            <div class="skill-icon js-icon">
+              <svg viewBox="0 0 32 32" width="20" height="20"><rect width="32" height="32" rx="3" fill="#f7df1e"/><path fill="#333" d="M10 24l2.2-1.3c.4.8.8 1.4 1.7 1.4.9 0 1.4-.4 1.4-1.8V14h2.7v8.3c0 3-1.7 4.3-4.2 4.3-2.2 0-3.5-1.2-4.2-2.6zm9.3-.3l2.2-1.3c.6 1 1.3 1.7 2.6 1.7 1.1 0 1.8-.5 1.8-1.3 0-.9-.7-1.2-1.9-1.7l-.6-.3c-2-.8-3.2-1.9-3.2-4 0-2 1.5-3.5 3.8-3.5 1.7 0 2.9.6 3.7 2.1l-2.1 1.4c-.4-.8-.9-1.1-1.6-1.1-.7 0-1.2.4-1.2 1.1 0 .8.5 1.1 1.6 1.5l.6.3c2.3 1 3.5 2.1 3.5 4.3 0 2.4-1.9 3.7-4.5 3.7-2.5 0-4.1-1.2-4.7-2.9z"/></svg>
+            </div>
+            <span class="skill-label">javascript</span>
+            <span class="skill-pct">45%</span>
+          </div>
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill js-fill" data-width="45"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SECTION 05 — CONTACT
+  ═══════════════════════════════════════ -->
+  <section id="contact" class="section-contact">
+    <span class="contact-bg-text">LET'S TALK</span>
+
+    <div class="contact-inner reveal">
+      <div class="contact-card">
+        <div class="contact-avatar"><img src="mnjr2.png"></div>
+        <p class="contact-cta">
+          Contact me to have a personal consultation<br>
+          for your brand or to develop your project
+        </p>
+        <p class="contact-email-label">EMAIL</p>
+        <p class="contact-email">kartika.p25061@satamail.my.id</p>
+        <div class="socials">
+          <a class="social-link" href="#" title="Instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a class="social-link" href="#" title="TikTok" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9.04a8.19 8.19 0 0 0 4.79 1.53V7.12a4.85 4.85 0 0 1-1.02-.43z"/></svg>
+          </a>
+          <a class="social-link" href="#" title="GitHub" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER NAV + FOOTER
+  ═══════════════════════════════════════ -->
+  <div class="footer-nav">
+    <a href="#experience">Experience</a>
+    <a href="#skill">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <footer>
+    <span class="footer-copy">©2026 KARTIKA</span>
+    <a href="#home" class="back-top">
+      Back to Top
+      <span class="back-top-arrow">↑</span>
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
